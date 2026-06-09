@@ -1,0 +1,18 @@
+{
+  "tipo": "Espacio público",
+  "descripcion": "Se reporta deterioro en los
+juegos infantiles del parque comunitario."
+}
+
+Se identifica un problema en la comunidad.
+Se clasifica como "Espacio público".
+Se describe el daño en los juegos infantiles del
+parque 
+La información se organiza en formato JSON.
+El reporte se envía a la plataforma o sistema.
+El sistema registra la incidencia.
+Las autoridades pueden revisar el reporte.
+Se pueden tomar acciones para solucionar el 
+problema.
+
+

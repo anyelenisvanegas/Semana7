@@ -1,0 +1,15 @@
+Escribe un texto de 8 a 10 líneas respondiendo:
+
+¿Por qué es importante que las comunidades puedan 
+registrar y consultar reportes o incidencias
+en una plataforma tecnológica?
+
+Las plataformas tecnológicas permiten a las 
+comunidades registrar y consultar reportes de forma
+organizada. Esto facilita la comunicación con las
+autoridades, mejora el seguimiento de los casos y 
+ayudar a resolver problemas más rápidamente. Además
+promueven la transparencia, fortalecen la 
+participación ciudadana y contribuyen al bienestar 
+de la comunidad.
+

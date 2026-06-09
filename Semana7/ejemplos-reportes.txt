@@ -1,0 +1,13 @@
+{
+  "tipo": "Espacio público",
+  "descripcion": "Deterioro de las bancas ubicadas
+en el parque comunitario"
+}
+
+{
+  "tipo": "Servicios públicos",
+  "descripcion": "Fuga de agua en una tubería 
+cercana a una zona residencial"
+}
+
+
